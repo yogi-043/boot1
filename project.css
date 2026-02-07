@@ -1,0 +1,30 @@
+.icon-box{
+            padding:1%;
+            border-radius:50%;
+            transition:0.3s;
+        }
+        .icon-box:hover{
+            
+            color:rgb(239, 27, 27);
+        }
+        .nav-title:hover{
+            border-bottom:2px solid blue;
+            color:rgb(32, 239, 125);
+        }
+        .text-align{
+            text-align:justify;
+            line-height: 1.5;
+        }
+        .social-circle{
+            width: 50px;
+            height: 50px;
+            border:1px solid rgba(42, 42, 219, 0.493);
+            border-radius:26px;
+        }
+        .dot{
+            width: 15px;
+            height:15px;
+            display:inline-block;
+            background-color: rgb(8, 243, 12);
+        }
+        
